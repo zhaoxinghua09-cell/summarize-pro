@@ -1,5 +1,22 @@
 # summarize-pro · 会议纪要专家
 
+[![skills.sh](https://skills.sh/b/zhaoxinghua09-cell/summarize-pro)](https://skills.sh/zhaoxinghua09-cell/summarize-pro) [![LobeHub](https://img.shields.io/badge/LobeHub-Skills%20Market-6f42c1)](https://lobehub.com/skills/zhaoxinghua09-cell-summarize-pro)
+
+## Install
+
+```bash
+npx skills add zhaoxinghua09-cell/summarize-pro
+```
+
+One command, no sign-in. Works with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, VS Code, Zed and any agent that reads `SKILL.md`.
+
+**Use when**
+- you have a meeting transcript, recording or long document and need minutes
+- you need action items with owners, due dates and decision status
+- you want a comparison table, timeline, key points or an executive brief
+- you must not invent anything: every figure has to trace back to the source
+- someone asks "who is responsible for what, and by when"
+
 <!-- LGD-ECOSYSTEM -->
 [![verifiability](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzhaoxinghua09-cell%2Flgd-skill-review%2Fmain%2Fbench%2Fbadge.json)](https://zhaoxinghua09-cell.github.io/lgd-skill-review/benchmark.html)
 
