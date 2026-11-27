@@ -4,7 +4,7 @@ displayName: summarize-pro
 slug: summarize-pro
 author: 诺声(Logos)@SynomosAI
 copyright: SynomosAI
-version: 2.0.7
+version: 2.0.8
 license: MIT
 description: >-
   Faithful summarizer, not a paraphraser. · Picks one of five output format families (minutes / comparison / timeline / bullets / cards) by reader intent, then compresses under a strict no-hallucination discipline: nothing absent from the source, ambiguity flagged rather than resolved, every figure copied verbatim. · Ships a zero-dependency offline toolchain (extract / citecheck / selfcheck / redact / validate / normdates / neutral / render) plus a 22-case golden set: citecheck traces each output sentence back to source tokens, extract grades every decision as firm / provisional / proposal / conditional and every action item as committed / named_unconfirmed / intent_only. · Standard library only, no network, no credentials. · Not a medical device, no clinical claims.
