@@ -58,14 +58,13 @@ display_name_en: summarize-pro
 
 
 
-# summarize-pro · 精简版（v2.1.0-slim）
+# summarize-pro
 
+**Iron law:** every figure and date must trace back to the source verbatim. Nothing absent is written, nothing ambiguous is resolved by guess.
 
+**Use when:** meeting minutes, meeting notes, transcript cleanup, decision log, action items with owners, comparison table, timeline, executive brief.
 
-原 406 行正文 → 本页 62 行；7 份 references → 1 份 `references/details.md`。
-
-依据 SkillsBench（arXiv 2602.12670）：聚焦型（2–3 模块）优于全面型文档。
-
+> Slim body by design. Reproduction proof: `python demo/tamper_test.py` (exit code 0 = pass). Full procedures live in `references/details.md`.
 
 
 ## 1 用法：只决定一件事——选格式族
